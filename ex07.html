@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulaire</title>
+</head>
+<body>
+     <h1>Créer un compte</h1>
+
+  <form action="#" method="post">
+    <fieldset>
+      <legend>Identité</legend>
+      <p>
+        <label for="nom">Nom :</label>
+        <input type="text" id="nom" name="nom" required>
+      </p>
+      <p>
+        <label for="prenom">Prénom :</label>
+        <input type="text" id="prenom" name="prenom" required>
+      </p>
+      <p>
+        <label for="naissance">Date de naissance :</label>
+        <input type="date" id="naissance" name="naissance" min="1900-01-01" max="">
+      </p>
+    </fieldset>
+     <fieldset>
+      <legend>Contact</legend>
+      <p>
+        <label for="telephone">Téléphone :</label>
+        <input type="tel" id="telephone" name="telephone"
+               pattern="^0[5-7]\d{8}$"
+               title="Le numéro doit commencer par 05, 06 ou 07 et contenir 10
+                chiffres.">
+      </p>
+      <p>
+        <label for="site">Site personnel :</label>
+        <input type="url" id="site" name="site">
+      </p>
+    </fieldset>
+    <fieldset>
+      <legend>Sécurité</legend>
+      <p>
+        <label for="password">Mot de passe :</label>
+        <input type="password" id="password" name="password" minlength="8" required>
+      </p>
+      <p>
+        <label for="confirm">Confirmer le mot de passe :</label>
+        <input type="password" id="confirm" name="confirm" minlength="8" required>
+      </p>
+    </fieldset>
+    <fieldset>
+      <legend>Préférences</legend>
+      <p>
+        <label>
+          <input type="checkbox" name="newsletter"> Recevoir la newsletter
+        </label>
+      </p>
+      <p>
+        Rôle :<br>
+        <label><input type="radio" name="role" value="etudiant"> Étudiant</label><br>
+        <label><input type="radio" name="role" value="pro"> Professionnel</label>
+      </p>
+    </fieldset>
+    <p>
+      <button type="submit">Créer le compte</button>
+    </p>
+  </form>
+</body>
+</html>
